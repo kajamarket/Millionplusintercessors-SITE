@@ -1,4 +1,4 @@
-# Million Plus Intercessors
+# Million Plus Intercessors site
 
 A statically generated ministry website and continental archive chronicling stories, testimonies, and timeless legacies of faith heroes transforming nations across Afric
 
